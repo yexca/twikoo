@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "twikoo-vercel": "2.0.17"
+    "twikoo-vercel": "2.0.18"
   },
   "engines": {
     "node": "24.x"
